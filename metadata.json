@@ -1,0 +1,7 @@
+{
+  "name": "Wine Locals Collections",
+  "description": "Um guia de viagens de vinho curado por IA, inspirado em coleções editoriais.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
